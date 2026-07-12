@@ -1,4 +1,4 @@
-<img width="1893" height="883" alt="Screenshot 2026-07-12 221405" src="https://github.com/user-attachments/assets/db932ab7-31f2-4167-ace9-443ded5d7b04" />
+
 # 🏋️‍♂️ AI Fitness Coach (Nothing OS Inspired UI)
 
 A full-stack web application designed to generate scientific, tailored workout programs. It dynamically calculates BMI, BMR, and TDEE, leveraging an advanced AI backend to craft custom training regimens.
@@ -11,13 +11,13 @@ A full-stack web application designed to generate scientific, tailored workout p
 
 <table>
   <tr>
-    <td align="center"><b>Desktop View / نمای دسکتاپ</b></td>
+    <td align="center"><b>Desktop View / نمای دسکتاپ</b>    <img width="1890" height="942" alt="Screenshot 2026-07-12 221420" src="https://github.com/user-attachments/assets/904c3b23-81d6-4077-95c4-0f3a7a364a9f" />
+ </td>
     <td align="center"><b>Mobile View / نمای موبایل</b></td>
   </tr>
   <tr>
-    <img width="1890" height="942" alt="Screenshot 2026-07-12 221420" src="https://github.com/user-attachments/assets/904c3b23-81d6-4077-95c4-0f3a7a364a9f" />
 
-    <img width="378" height="837" alt="Screenshot 2026-07-12 221514" src="https://github.com/user-attachments/assets/e796e396-fac4-408a-8d42-19e53e8c9711" />
+    
 
   </tr>
 </table>
