@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Fitness Coach</title>
+    <!-- اضافه کردن فونت خاص دات‌ماتریس ناتینگ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- دکمه سوییچ زبان به سبک مونوکروم ناتینگ -->
+        <div class="lang-switch-container">
+            <button id="langToggle" class="lang-btn">FA</button>
+        </div>
+
+        <h1 class="nothing-title" data-i18n="title">🏋️‍♂️ AI FITNESS COACH</h1>
+        <p class="subtitle" data-i18n="subtitle">Enter your details to generate your tailored AI workout program</p>
+        
+        <form id="coachForm">
+            <!-- ردیف سن و جنسیت -->
+            <div class="form-group">
+                <div class="row">
+                    <div class="input-card">
+                        <label data-i18n="label-age">Age</label>
+                        <input type="number" id="age" required min="13" max="99" value="22">
+                    </div>
+                    <div class="input-card">
+                        <label data-i18n="label-gender">Gender</label>
+                        <select id="gender">
+                            <option value="male" data-i18n="opt-male">Male</option>
+                            <option value="female" data-i18n="opt-female">Female</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ردیف قد و وزن -->
+            <div class="form-group">
+                <div class="row">
+                    <div class="input-card">
+                        <label data-i18n="label-height">Height (cm)</label>
+                        <input type="number" id="height" required min="100" max="250" value="180">
+                    </div>
+                    <div class="input-card">
+                        <label data-i18n="label-weight">Weight (kg)</label>
+                        <input type="number" id="weight" required min="30" max="300" value="75">
+                    </div>
+                </div>
+            </div>
+
+            <!-- ردیف هدف ورزشی -->
+            <div class="form-group">
+                <div class="input-card">
+                    <label data-i18n="label-goal">Fitness Goal</label>
+                    <select id="goal">
+                        <option value="Muscle Building" data-i18n="opt-muscle">Muscle Building</option>
+                        <option value="Fat Loss" data-i18n="opt-fat">Fat Loss / Shredding</option>
+                        <option value="Endurance" data-i18n="opt-endurance">Endurance & Strength</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- ردیف سطح تجربه -->
+            <div class="form-group">
+                <div class="input-card">
+                    <label data-i18n="label-experience">Experience Level</label>
+                    <select id="experience">
+                        <option value="beginner" data-i18n="opt-beginner">Beginner (New to Gym)</option>
+                        <option value="intermediate" selected data-i18n="opt-intermediate">Intermediate (1-2 years)</option>
+                        <option value="advanced" data-i18n="opt-advanced">Advanced (Heavy Lifter)</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- ردیف روزها و مدت زمان تمرین -->
+            <div class="form-group">
+                <div class="row">
+                    <div class="input-card">
+                        <label data-i18n="label-days">Days / Week</label>
+                        <input type="number" id="workout_days" required min="1" max="7" value="4">
+                    </div>
+                    <div class="input-card">
+                        <label data-i18n="label-duration">Duration (mins)</label>
+                        <input type="number" id="workout_duration" required min="15" max="180" value="60">
+                    </div>
+                </div>
+            </div>
+
+            <!-- ردیف آسیب دیدگی -->
+            <div class="form-group">
+                <div class="input-card">
+                    <label data-i18n="label-injury">Injuries / Limitations (Optional)</label>
+                    <input type="text" id="injury" placeholder="e.g., Lower back pain, none">
+                </div>
+            </div>
+
+            <button type="submit" id="submitBtn" data-i18n="btn-submit">Generate My Program 🚀</button>
+        </form>
+
+        <div id="loading" class="hidden" data-i18n="loading-text">Generating your scientific program... Please wait...⏳</div>
+
+        <div id="result" class="hidden">
+            <h2 class="nothing-sub-title" data-i18n="res-title">📊 YOUR DASHBOARD</h2>
+            <div class="metrics-grid">
+                <div class="metric-card"><strong data-i18n="res-bmi">BMI:</strong> <span id="resBmi"></span> (<span id="resStatus"></span>)</div>
+                <div class="metric-card"><strong data-i18n="res-bmr">BMR:</strong> <span id="resBmr"></span> kcal</div>
+                <div class="metric-card"><strong data-i18n="res-tdee">TDEE:</strong> <span id="resTdee"></span> kcal</div>
+            </div>
+            <h3 class="nothing-sub-title" data-i18n="res-plan-title">📝 TAILORED PLAN</h3>
+            <pre id="workoutOutput"></pre>
+        </div>
+
+        <!-- فوتر ناتینگ فون با اسم شما -->
+        <div class="footer">
+            <p><span data-i18n="footer-developed">Developed by</span> <strong data-i18n="developer-name">Mohammad Mahdi Shahbazian</strong></p>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

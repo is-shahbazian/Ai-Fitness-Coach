@@ -1,0 +1,222 @@
+:root {
+    --bg-pure-dark: #0b0b0b; /* مشکی خالص OLED */
+    --card-dark: #1c1c1e;    /* خاکستری تیره ناتینگ فون */
+    --accent-red: #ff2d2d;   /* قرمز شناسه Nothing */
+    --border-soft: #2c2c2e;
+    --text-primary: #ffffff;
+    --text-secondary: #a1a1aa;
+    --font-dot: 'VT323', monospace; /* فونت ماتریکس نقطه‌ای */
+    --font-clean: 'Space Grotesk', sans-serif;
+}
+
+body {
+    font-family: var(--font-clean);
+    background-color: var(--bg-pure-dark);
+    color: var(--text-primary);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    letter-spacing: -0.02em;
+}
+
+.container {
+    background: var(--bg-pure-dark);
+    padding: 25px;
+    border-radius: 28px;
+    width: 100%;
+    max-width: 500px;
+    box-sizing: border-box;
+}
+
+/* استایل تیترهای به سبک دات ماتریکس */
+.nothing-title {
+    font-family: var(--font-dot);
+    font-size: 42px;
+    text-align: left;
+    margin-bottom: 2px;
+    color: var(--text-primary);
+    letter-spacing: 2px;
+}
+
+.nothing-sub-title {
+    font-family: var(--font-dot);
+    font-size: 28px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+    color: var(--text-primary);
+    border-bottom: 1px dashed var(--border-soft);
+    padding-bottom: 5px;
+}
+
+html[dir="rtl"] .nothing-title, 
+html[dir="rtl"] .nothing-sub-title {
+    text-align: right;
+}
+
+.subtitle {
+    text-align: left;
+    color: var(--text-secondary);
+    margin-bottom: 30px;
+    font-size: 13px;
+}
+html[dir="rtl"] .subtitle { text-align: right; }
+
+/* مدیریت وایت‌اسپیس و فاصله اصولی بین تمام ردیف‌ها */
+.form-group { 
+    margin-bottom: 18px; 
+}
+
+/* ساختار ردیف‌های دو باکسی */
+.row { 
+    display: flex; 
+    gap: 16px; 
+    margin-bottom: 0; 
+}
+.row > .input-card { 
+    flex: 1; 
+}
+
+/* کارت‌های ورودی مجزا مشابه المان‌های ناتینگ */
+.input-card {
+    background: var(--card-dark);
+    border: 1px solid var(--border-soft);
+    padding: 14px 18px;
+    border-radius: 18px;
+    margin-bottom: 0;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease;
+}
+
+.input-card:focus-within {
+    border-color: #444446; /* هایلایت ملایم هنگام فوکوس روی باکس */
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 11px;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    letter-spacing: 0.05em;
+}
+
+input, select {
+    width: 100%;
+    padding: 4px 0;
+    background: transparent;
+    border: none;
+    color: #fff;
+    box-sizing: border-box;
+    font-size: 16px;
+    font-family: var(--font-clean);
+    font-weight: 600;
+}
+input:focus, select:focus { outline: none; }
+
+/* حل مشکل کنتراست و رنگ پس‌زمینه سفید منوهای کشویی */
+select option {
+    background-color: #1c1c1e; /* رنگ تیره هماهنگ با تم */
+    color: #ffffff;            /* متن کاملاً سفید و خوانا */
+    padding: 12px;
+    font-size: 14px;
+}
+
+/* استایل دکمه قرمز ناتینگ فون */
+button[type="submit"] {
+    width: 100%;
+    padding: 16px;
+    background: var(--accent-red);
+    border: none;
+    border-radius: 24px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 10px;
+    font-family: var(--font-clean);
+    transition: transform 0.1s ease, background 0.2s;
+}
+button[type="submit"]:hover { background: #e02424; }
+button[type="submit"]:active { transform: scale(0.98); }
+
+/* دکمه سوییچ زبان مونوکروم */
+.lang-switch-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: -10px;
+}
+.lang-btn {
+    width: auto !important;
+    padding: 6px 14px !important;
+    font-size: 11px !important;
+    font-weight: 600;
+    background: var(--card-dark) !important;
+    border: 1px solid var(--border-soft) !important;
+    border-radius: 20px !important;
+    color: var(--text-primary) !important;
+    cursor: pointer;
+    font-family: var(--font-clean);
+}
+
+.hidden { display: none; }
+#loading { 
+    text-align: center; 
+    margin: 25px 0; 
+    color: var(--accent-red); 
+    font-family: var(--font-dot);
+    font-size: 22px;
+}
+
+/* شبکه کارت‌های بخش نتایج داشبورد */
+.metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 15px 0;
+}
+.metric-card {
+    background: var(--card-dark);
+    border: 1px solid var(--border-soft);
+    padding: 14px 10px;
+    border-radius: 16px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+.metric-card span {
+    display: block;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 4px;
+}
+
+pre {
+    background: var(--card-dark);
+    padding: 20px;
+    border-radius: 20px;
+    white-space: pre-wrap;
+    font-family: var(--font-clean);
+    font-size: 14px;
+    line-height: 1.6;
+    border: 1px solid var(--border-soft);
+    color: #e4e4e7;
+}
+
+/* فوتر سازنده به سبک دیزاین مینیمال ناتینگ */
+.footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 15px;
+    border-top: 1px solid var(--border-soft);
+    font-size: 11px;
+    color: var(--text-secondary);
+    letter-spacing: 0.02em;
+}
+.footer strong {
+    color: #fff;
+    font-weight: 600;
+}

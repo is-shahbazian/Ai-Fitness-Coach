@@ -1,0 +1,157 @@
+{
+  "system_meta": {
+    "version": "2.0.0",
+    "description": "Enriched expert knowledge base for biomechanical exercise selection and progression mapping."
+  },
+  "exercises": {
+    "chest": [
+      {
+        "name": "Barbell Bench Press",
+        "type": "Compound",
+        "primary": "Lower/Mid Pectoralis",
+        "secondary": ["Triceps Brachii", "Anterior Deltoid"],
+        "cue": "Keep scapula retracted and feet flat on the floor."
+      },
+      {
+        "name": "Incline Dumbbell Press",
+        "type": "Compound",
+        "primary": "Clavicular Head (Upper Chest)",
+        "secondary": ["Anterior Deltoid", "Triceps"],
+        "cue": "Set bench angle to 30-45 degrees to optimize upper chest recruitment."
+      },
+      {
+        "name": "Cable Crossover",
+        "type": "Isolation",
+        "primary": "Sternal Head (Inner/Lower Chest)",
+        "secondary": ["Anterior Deltoid"],
+        "cue": "Focus on the squeeze at the peak contraction, do not use momentum."
+      }
+    ],
+    "back": [
+      {
+        "name": "Pull-ups / Lat Pulldown",
+        "type": "Compound",
+        "primary": "Latissimus Dorsi",
+        "secondary": ["Biceps Brachii", "Rhomboids", "Teres Major"],
+        "cue": "Drive your elbows down towards your hips, avoid shrugging."
+      },
+      {
+        "name": "Barbell Bent Over Row",
+        "type": "Compound",
+        "primary": "Rhomboids, Mid/Lower Trapezius",
+        "secondary": ["Latissimus Dorsi", "Rear Deltoids", "Brachialis"],
+        "cue": "Maintain a neutral spine and pull the bar towards your lower belly."
+      },
+      {
+        "name": "Hyperextensions",
+        "type": "Isolation",
+        "primary": "Erector Spinae (Lower Back)",
+        "secondary": ["Gluteus Maximus", "Hamstrings"],
+        "cue": "Squeeze glutes at the top, do not hyperextend the spine beyond straight."
+      }
+    ],
+    "legs": [
+      {
+        "name": "Barbell Back Squat",
+        "type": "Compound",
+        "primary": "Quadriceps, Gluteus Maximus",
+        "secondary": ["Hamstrings", "Core", "Erector Spinae"],
+        "cue": "Break at hips and knees simultaneously, keep knees tracking over toes."
+      },
+      {
+        "name": "Romanian Deadlift (RDL)",
+        "type": "Compound",
+        "primary": "Hamstrings",
+        "secondary": ["Gluteus Maximus", "Lower Back"],
+        "cue": "Hinge at the hips, push hips backward until a deep stretch is felt."
+      },
+      {
+        "name": "Leg Extension",
+        "type": "Isolation",
+        "primary": "Quadriceps",
+        "secondary": [],
+        "cue": "Pause briefly at full extension, keep hips firmly planted in the seat."
+      }
+    ],
+    "shoulders": [
+      {
+        "name": "Overhead Dumbbell Press",
+        "type": "Compound",
+        "primary": "Anterior Deltoid",
+        "secondary": ["Lateral Deltoid", "Triceps Brachii"],
+        "cue": "Keep forearms vertical and core braced throughout the lift."
+      },
+      {
+        "name": "Dumbbell Lateral Raise",
+        "type": "Isolation",
+        "primary": "Lateral Deltoid (Side Shoulder)",
+        "secondary": ["Trapezius"],
+        "cue": "Lead with the elbows, pour imaginary water at the top of the movement."
+      },
+      {
+        "name": "Face Pulls",
+        "type": "Isolation",
+        "primary": "Posterior Deltoid (Rear Shoulder)",
+        "secondary": ["Rotator Cuff", "Rhomboids"],
+        "cue": "Pull rope towards ears and separate hands, emphasizing external rotation."
+      }
+    ],
+    "arms": [
+      {
+        "name": "Dumbbell Bicep Curl",
+        "type": "Isolation",
+        "primary": "Biceps Brachii",
+        "secondary": ["Brachialis", "Forearms"],
+        "cue": "Keep elbows locked at your sides, supinate wrists at the top."
+      },
+      {
+        "name": "Tricep Overhead Extension",
+        "type": "Isolation",
+        "primary": "Triceps Long Head",
+        "secondary": [],
+        "cue": "Keep upper arms stationary near head, flare elbows as little as possible."
+      }
+    ],
+    "core": [
+      {
+        "name": "Hanging Leg Raise",
+        "type": "Isolation",
+        "primary": "Rectus Abdominis (Lower Abs)",
+        "secondary": ["Hip Flexors"],
+        "cue": "CurI your pelvis upwards, do not just swing your legs."
+      },
+      {
+        "name": "Plank",
+        "type": "Isometric",
+        "primary": "Transverse Abdominis (Core Stability)",
+        "secondary": ["Glutes", "Shoulders"],
+        "cue": "Maintain a straight line from head to heels, squeeze glutes and abs."
+      }
+    ]
+  },
+  "progression_baselines": {
+    "beginner": {
+      "reps_range": "12-15 reps",
+      "sets": 3,
+      "rest_seconds": 90,
+      "strategy": "Focus on motor unit recruitment, structural adaptation, and perfect form execution."
+    },
+    "intermediate": {
+      "reps_range": "8-12 reps",
+      "sets": 4,
+      "rest_seconds": 75,
+      "strategy": "Progressive overload via volume expansion, focus on hypertrophy and mind-muscle connection."
+    },
+    "advanced": {
+      "reps_range": "5-8 reps (Heavy Compound) / 10-15 reps (Isolation)",
+      "sets": 4,
+      "rest_seconds": 60,
+      "strategy": "High intensity techniques, periodized strength phases, and eccentric control focus."
+    }
+  },
+  "goal_modifications": {
+    "Muscle Building": "Slight caloric surplus (TDEE + 300kcal). Prioritize mechanical tension and high volume.",
+    "Fat Loss": "Caloric deficit (TDEE - 500kcal). Prioritize metabolic stress and maintaining heavy loads to preserve lean mass.",
+    "Endurance": "Isocaloric / Maintenance. Prioritize metabolic conditioning, lower rest periods, and high-repetition threshold."
+  }
+}
