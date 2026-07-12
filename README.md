@@ -1,5 +1,5 @@
 
-# 🏋️‍♂️ AI Fitness Coach (Nothing OS Inspired UI)
+# 🏋️‍♂️ AI Fitness Coach 
 
 A full-stack web application designed to generate scientific, tailored workout programs. It dynamically calculates BMI, BMR, and TDEE, leveraging an advanced AI backend to craft custom training regimens.
 
