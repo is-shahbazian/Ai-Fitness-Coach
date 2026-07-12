@@ -13,7 +13,8 @@ A full-stack web application designed to generate scientific, tailored workout p
   <tr>
     <td align="center"><b>Desktop View / نمای دسکتاپ</b>    <img width="1890" height="942" alt="Screenshot 2026-07-12 221420" src="https://github.com/user-attachments/assets/904c3b23-81d6-4077-95c4-0f3a7a364a9f" />
  </td>
-    <td align="center"><b>Mobile View / نمای موبایل</b></td>
+    <td align="center"><b>Mobile View / نمای موبایل</b> <img width="378" height="837" alt="Screenshot 2026-07-12 221514" src="https://github.com/user-attachments/assets/81b0327f-8661-470b-a9b1-0ef33ba796c3" />
+</td>
   </tr>
   <tr>
 
